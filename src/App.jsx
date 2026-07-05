@@ -13,6 +13,7 @@ import Brands from './pages/Brands';
 import EyeTest from './pages/EyeTest';
 import Contact from './pages/Contact';
 import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsConditions from './pages/TermsConditions';
 
 function App() {
   return (
@@ -30,6 +31,7 @@ function App() {
             <Route path="/eye-test" element={<EyeTest />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy" element={<PrivacyPolicy />} />
+            <Route path="/terms" element={<TermsConditions />} />
           </Routes>
         </main>
         <Footer />
